@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f1a">
+<title>Mes langues — Portail</title>
+<style>
+:root{
+  --bg:#0b0f1a; --card:#151d30; --card2:#1b2540; --line:#25304d;
+  --txt:#e8edf7; --muted:#8b97b3; --accent:#ffb020; --accent2:#ff8f1f;
+  --blue:#4d8dff; --red:#e5484d;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:radial-gradient(1200px 600px at 50% -180px,#1a2440 0,transparent 60%),var(--bg);
+  color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  min-height:100vh;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;align-items:center;
+  padding:0 18px calc(30px + env(safe-area-inset-bottom));
+}
+.wrap{width:100%;max-width:560px}
+header{text-align:center;padding:46px 0 8px}
+.logo{font-size:34px;font-weight:900;letter-spacing:-.03em;
+  background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{color:var(--muted);font-size:14px;margin-top:6px}
+.grid{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+a.app{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:20px;text-decoration:none;color:inherit;transition:transform .1s,border-color .2s,box-shadow .2s;
+  box-shadow:0 8px 30px rgba(0,0,0,.3)}
+a.app:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(0,0,0,.4)}
+a.app:active{transform:scale(.99)}
+.flag{width:58px;height:58px;border-radius:15px;display:grid;place-items:center;font-size:32px;flex:0 0 auto;
+  background:linear-gradient(135deg,#ffffff12,#ffffff05)}
+.info{flex:1;min-width:0}
+.info .name{font-weight:900;font-size:20px;letter-spacing:-.01em}
+.info .lang{color:var(--muted);font-size:13px;margin-top:1px}
+.info .desc{color:var(--muted);font-size:13px;margin-top:6px;line-height:1.4}
+.pill{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:20px;margin-top:8px;
+  background:#ffb02018;color:var(--accent)}
+.pill.b{background:#4d8dff18;color:var(--blue)}
+.arrow{color:var(--muted);font-size:22px;flex:0 0 auto}
+a.app.en{border-color:#4d8dff44}
+a.app.es{border-color:#e5484d55}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px;line-height:1.6}
+footer b{color:var(--txt)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Mes langues</div>
+    <div class="tag">Choisis la langue à travailler aujourd'hui 🎯</div>
+  </header>
+
+  <div class="grid">
+    <a class="app en" href="https://niclaeysthomas-ctrl.github.io/990/">
+      <div class="flag">🇬🇧</div>
+      <div class="info">
+        <div class="name">990</div>
+        <div class="lang">Anglais · prépa TOEIC / C2</div>
+        <div class="desc">Grammaire, cartes SRS bilingues, traduction, écoute Part 2‑4, examens blancs et objectif quotidien.</div>
+        <span class="pill b">Objectif TOEIC 900 → C2</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="app es" href="https://niclaeysthomas-ctrl.github.io/cumbre/">
+      <div class="flag">🇪🇸</div>
+      <div class="info">
+        <div class="name">CUMBRE</div>
+        <div class="lang">Espagnol · A2 → C1 / DELE</div>
+        <div class="desc">Grammaire progressive (ser/estar → subjonctif), cartes SRS, traduction FR⇄ES, écoute et examens CEFR.</div>
+        <span class="pill">Objectif C1</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+
+  <footer>
+    Deux apps, un moteur commun (répétition espacée, coach, trophées, « mes erreurs »).<br>
+    <b>Une série par jour dans chaque</b> et le niveau grimpe tout seul. ¡Vamos! · Let's go!
+  </footer>
+</div>
+</body>
+</html>
